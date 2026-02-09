@@ -1,0 +1,20 @@
+{
+  "embeddings": [
+    {
+      "tensorName": "Brick Images",
+      "tensorShape": [
+        150,
+        1280
+      ],
+      "tensorPath": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/embeddings.tsv",
+      "metadataPath": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/metadata.tsv",
+      "sprite": {
+        "imagePath": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/sprite_sheet.jpg",
+        "singleImageDim": [
+          100,
+          100
+        ]
+      }
+    }
+  ]
+}
