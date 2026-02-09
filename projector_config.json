@@ -6,10 +6,10 @@
         150,
         1280
       ],
-      "tensorPath": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/embeddings.tsv",
-      "metadataPath": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/metadata.tsv",
+      "tensorPath": "https://raw.githubusercontent.com/psit-zz-hur/ep2/main/embeddings.tsv",
+      "metadataPath": "https://raw.githubusercontent.com/psit-zz-hur/ep2/main/metadata.tsv",
       "sprite": {
-        "imagePath": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/sprite_sheet.jpg",
+        "imagePath": "https://raw.githubusercontent.com/psit-zz-hur/ep2/main/sprite_sheet.jpg",
         "singleImageDim": [
           100,
           100
